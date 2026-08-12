@@ -1,0 +1,42 @@
+{
+  "navbar": {
+    "home": { "en": "Home", "hu": "Kezdőlap" },
+    "history": { "en": "Our Story", "hu": "Történetünk" },
+    "gallery": { "en": "Gallery", "hu": "Galéria" },
+    "menu": { "en": "Menu", "hu": "Étlap" },
+    "findus": { "en": "Find us", "hu": "Kapcsolat" }
+  },
+  "hero": {
+    "tagline": { "en": "Taste the perfection in every bite and sip.", "hu": "Ízlelje meg a tökéletességet minden falatban és kortyban." }
+  },
+  "history": {
+    "title": { "en": "Our Story", "hu": "Történetünk" },
+    "content": { 
+      "en": "Founded in the heart of the city, our cafe has been serving the finest coffee and pastries since 1992. We believe in quality, community, and the art of brewing.", 
+      "hu": "A város szívében alapított kávézónk 1992 óta kínálja a legfinomabb kávét és péksüteményeket. Hiszünk a minőségben, a közösségben és a kávéfőzés művészetében." 
+    }
+  },
+  "gallery": {
+    "title": { "en": "Gallery", "hu": "Galéria" }
+  },
+  "findus": {
+    "title": { "en": "Find us", "hu": "Kapcsolat" }
+  },
+  "menu": {
+    "title": { "en": "Our Menu", "hu": "Étlapunk" }
+  },
+  "footer": {
+    "brand": { "en": "Cafe & Restaurant", "hu": "Kávézó & Étterem" },
+    "description": { 
+      "en": "The house on the square that keeps its lights on late. Family recipes, warm windows, and a chair for every night owl.", 
+      "hu": "A ház a téren, ahol későig égnek a fények. Családi receptek, meleg ablakok, és egy szék minden éjjeli bagolynak." 
+    },
+    "explore": { "en": "Explore", "hu": "Felfedezés" },
+    "specialties": { "en": "Specialties", "hu": "Specialitások" },
+    "location": { "en": "Locations", "hu": "Helyszínek" },
+    "faq": { "en": "FAQ", "hu": "GyIK" },
+    "visit": { "en": "Visit", "hu": "Látogatás" },
+    "emailUs": { "en": "Email us", "hu": "Írjon nekünk" },
+    "follow": { "en": "Follow", "hu": "Kövess minket" }
+  }
+}
