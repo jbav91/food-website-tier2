@@ -5,8 +5,8 @@ function Gallery() {
   const { t } = useTranslation();
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // Dynamically load all images from the public/images directory
-  const imageModules = import.meta.glob('/public/images/*.{png,jpg,jpeg,webp,svg}', { eager: true, query: '?url', import: 'default' });
+  // Dynamically load all images from the src/assets/images directory
+  const imageModules = import.meta.glob('../assets/images/*.{png,jpg,jpeg,webp,svg}', { eager: true, query: '?url', import: 'default' });
   const images = Object.values(imageModules);
 
   const nextSlide = () => {
